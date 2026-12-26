@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası — Sınav ne zaman?</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --border: #E2D9CC;
+      --ink: #241F21;
+      --muted: #655D59;
+      --accent: #185EA8;
+      --pastel-blue-bg: #EEF5FD;
+      --pastel-blue-border: #BFD7F5;
+      --disclaimer-bg: #FFF6E8;
+      --disclaimer-border: #EED5AE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: var(--pastel-blue-bg);
+      border: 1px solid var(--pastel-blue-border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      background: #DCEAFB;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+    .disclaimer {
+      background: var(--disclaimer-bg);
+      border: 1px solid var(--disclaimer-border);
+      border-radius: 16px;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17.5px;
+      color: var(--ink);
+    }
+    p, li {
+      font-size: 14.5px;
+      color: #363033;
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li:last-child, p:last-child {
+      margin-bottom: 0;
+    }
+    code {
+      background: #F2ECE3;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="badge">BorDesign · Gizlilik Politikası</span>
+      <h1>Sınav ne zaman? — Gizlilik Politikası</h1>
+      <p class="meta">Son güncelleme: 26 Aralık 2026 · Paket kimliği: <code>com.sinavnezamandi.sinav_ne_zamandi</code></p>
+    </section>
+
+    <div class="disclaimer">
+      <strong>Resmî Kurum Bilgilendirmesi:</strong> Bu uygulama BorDesign tarafından geliştirilmiştir; ÖSYM, MEB, YÖK veya herhangi bir resmî devlet kurumuyla bağlantılı değildir. Yalnızca kamuya açık verilerden ve güncel müfredattan yararlanılarak bilgilendirme amaçlı hazırlanmıştır.
+    </div>
+
+    <section class="card">
+      <h2>1. Toplanmayan Veriler</h2>
+      <p><strong>Sınav ne zaman?</strong> uygulaması kullanıcı hesabı gerektirmez ve kişisel veri toplamaz.</p>
+      <ul>
+        <li>Ad, soyad, e-posta adresi, telefon numarası, konum bilgisi veya reklam/cihaz kimliği <strong>toplanmaz</strong>.</li>
+        <li>Kullanıcı davranışlarını izleyen üçüncü taraf analitik veya reklam SDK'ları kullanılmaz.</li>
+        <li>Hiçbir kişisel bilgi harici sunuculara gönderilmez veya üçüncü taraflarla paylaşılmaz.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Cihaz İçi Yerel Depolama</h2>
+      <p>Uygulamada yaptığınız tüm seçimler yalnızca <strong>kendi cihazınızda</strong> yerel olarak (<code>SharedPreferences</code> ve ana ekran widget depolaması) saklanır:</p>
+      <ul>
+        <li>Takip etmeyi seçtiğiniz sınav bölümleri ve favori/widget sınav seçimleriniz,</li>
+        <li>Elle eklediğiniz veya düzenlediğiniz sınav adları, tarihleri ve kişisel notlarınız,</li>
+        <li>Kurduğunuz sınav hatırlatma tarih ve saatleri,</li>
+        <li>Açık / koyu tema ve ana ekran widget renk tercihleriniz.</li>
+      </ul>
+      <p style="margin-top:10px;">Uygulama cihazınızdan kaldırıldığında veya uygulama verileri temizlendiğinde yerel kayıtların tamamı silinir.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Uygulama İzinleri</h2>
+      <ul>
+        <li><strong>Bildirimler (<code>POST_NOTIFICATIONS</code> ve <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Yalnızca kullanıcının kendi belirlediği sınav hatırlatmalarını cihaz içinde göstermek ve cihaz yeniden başlatıldığında aktif tutmak için kullanılır.</li>
+        <li><strong>İnternet (<code>INTERNET</code>):</strong> Kullanıcının dokunduğu geçmiş sınavlar / genel bilgilendirme bağlantılarını (ÖSYM, MEB, YÖK) cihazın tarayıcısında açmak ve isteğe bağlı manuel takvim güncellemesi yapmak için kullanılır.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Dış Bağlantılar</h2>
+      <p>Uygulama içerisindeki örnek sorular ve bilgilendirme linkleri ilgili kurumların (ÖSYM, MEB vb.) kamuya açık resmî web sitelerine yönlendirir. Bu sitelerin içerik ve gizlilik politikaları kendi sorumluluklarındadır.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Çocukların Gizliliği</h2>
+      <p>Uygulama, ortaokul, lise ve üstü sınavlara hazırlanan öğrenciler için bilgilendirme takvimi sunar ve çocuklardan ya da diğer kullanıcılardan hiçbir kişisel veri toplamaz.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. English Summary (Privacy Policy)</h2>
+      <p><strong>Sınav ne zaman?</strong> (developed by <strong>BorDesign</strong>, <code>com.sinavnezamandi.sinav_ne_zamandi</code>) does not collect, store on external servers, or share any personal data. No third-party ads or analytics trackers are used.</p>
+      <p>All user preferences, selected exam categories, custom exams, local notification schedules, and widget settings remain strictly on-device via <code>SharedPreferences</code>. Notifications are scheduled locally on the device, and internet access is only used when opening user-tapped official exam information links (ÖSYM/MEB/YÖK) or performing a manual calendar sync.</p>
+    </section>
+
+    <footer>
+      Sınav ne zaman? · BorDesign (@orhanakkus07) · 2026
+    </footer>
+  </main>
+</body>
+</html>
